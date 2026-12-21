@@ -6,3 +6,5 @@ build/
 *.spec
 .venv/
 .idea/
+.programmer/
+work/

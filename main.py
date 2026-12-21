@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 import argparse
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 from cmd_info import cmd_info
 from cmd_tasks import cmd_tasks, cmd_submit

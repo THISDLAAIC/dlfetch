@@ -15,6 +15,12 @@ immediately and stored in the system keyring (macOS Keychain / Windows Credentia
 Linux Secret Service) — never written to disk in plain text. If no keyring is available
 (e.g. a headless Linux server), it falls back to `~/.dlfetch/credentials` with permission 0600.
 
+To avoid including CAPTCHA bypass code in DLFetch and causing unnecessary legal or
+maintenance issues for developers, the related implementation is hosted separately at
+[rs.api.thisdlit.com](https://rs.api.thisdlit.com), in the private `THISDLAAIC/real-schedule`
+project. Security verification requires no browser or Node.js installation, and the
+service does not retain user data.
+
 To reset saved credentials (e.g. after changing your password), run `dlfetch logout`,
 then run `dlfetch` again to re-enter them.
 
